@@ -4,6 +4,7 @@
 #include <iostream>
 #include <map>
 #include <string>
+#include <stdexcept>
 using namespace std;
 struct R{string tenant,order;int amount,seq;};
 class Platform{array<map<string,R>,3>data;array<array<int,3>,3>rep{{{{1,1,1}},{{1,1,1}},{{1,1,1}}}};map<string,R>keys;
