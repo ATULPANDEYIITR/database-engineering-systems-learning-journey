@@ -1,5 +1,6 @@
 /* Day 113: Time-Series Databases. Aggregate timestamped measurements into windows and apply retention based on event time.
    Compile with C++17 and warnings enabled. */
+#include <algorithm>
 #include <iostream>
 #include <map>
 #include <string>
